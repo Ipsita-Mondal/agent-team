@@ -53,3 +53,7 @@ Your budget, leads, drafts and email address stay in `data/`, `outbox/` and `my-
 Electron, three.js and plain Node.js.
 
 The Instagram, LinkedIn and founder skills in `skills/` are by Jake Schincariol, under the [MIT License](skills/LICENSE). The idea was inspired by [@w_cr_bm](https://www.instagram.com/w_cr_bm) on Instagram.
+
+## License
+
+[MIT](LICENSE). The skills in `skills/` keep their own [MIT License](skills/LICENSE).

@@ -1,0 +1,8 @@
+node_modules/
+# private: your money, leads, drafts and email address
+data/
+outbox/
+agents.json
+my-email.txt
+.DS_Store
+__pycache__/

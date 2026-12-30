@@ -1,0 +1,1 @@
+{"name":"agent-team","version":"0.1.0","private":true,"main":"main.js","scripts":{"start":"electron .","test":"node test.js"},"dependencies":{"three":"^0.188.0"},"devDependencies":{"electron":"^45.8.3"}}
